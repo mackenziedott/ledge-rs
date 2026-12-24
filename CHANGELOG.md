@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/guarapiche-labs/ledge-rs/compare/v0.1.1...v0.1.2) (2026-12-24)
+
+
+### Documentation
+
+* **design:** 0019 merge queue and group commit for hot branches ([#135](https://github.com/guarapiche-labs/ledge-rs/issues/135)) ([#323](https://github.com/guarapiche-labs/ledge-rs/issues/323)) ([5d175f3](https://github.com/guarapiche-labs/ledge-rs/commit/5d175f33ad455e9f6f5543487e3caf1ed5171101))
+
 ## [0.1.1](https://github.com/guarapiche-labs/ledge-rs/compare/v0.1.0...v0.1.1) (2026-12-24)
 
 
